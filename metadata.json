@@ -1,0 +1,6 @@
+{
+  "name": "TaxForensics - IT Raid & Digital Evidence Simulator",
+  "description": "Interactive Income Tax Department Search & Raid Investigation Training Simulator focusing on digital evidence, chain of custody, encrypted database analysis, OSINT, IP tracing, evidence correlation, and final report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
